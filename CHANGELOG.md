@@ -3,6 +3,35 @@
 What changed in each playtest build, newest first. Downloads are on the
 [playtest page](https://github.com/finalgeneration-arch/prime-below-playtest/releases).
 
+## v0.1.4 - 2026-12-30
+
+### Added
+- Dying no longer ends the game. You lose your progress towards the next level and
+  half your gold, the game autosaves, and you wake at the last altar you used.
+- Losing a lesson with the monks in the Priest Barracks restarts that fight.
+- The Central Hall is bigger, with new rooms and people to talk to.
+- The guard on the Lower Access stairs can be talked into leaving. They're hungry.
+- Undeath: A Guide to Cheating Old Age, a book hidden in the Cathedral.
+- New Story Skills to find in the Central Hall: Identify, Death Ward, and
+  either Haste or Maim.
+- You can change your name after the start of the game.
+- The accounting office in the Central Hall keeps a record of all the gold you have
+  earned and spent, the EXP and skill points your party has gained, and a count of
+  everyone in Regalia that changes as you play.
+- New title screen music.
+- The upstairs of the inn, off the Main Courtyard, and the Luxurious Blanket: worn
+  like a cape, terrible for your Speed, and worth good money.
+- A sound when you learn a skill in the skill tree.
+
+### Changed
+- The skill tree and equip menu open for you when Whimsle gives you your class.
+- The kingdom is called Regalia everywhere. A few lines still said Prime.
+- The Courtyard and Cathedral have been reworked in places.
+- The rats rush forwards.
+
+### Fixed
+- "Received" is spelled correctly on the Small Shield and Cosmic Guide messages.
+
 ## v0.1.3 - 2026-12-29
 
 ### Changed
