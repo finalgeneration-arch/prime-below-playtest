@@ -44,7 +44,7 @@ Newest first. [Downloads](https://github.com/finalgeneration-arch/prime-below-pl
 - Enemies: Sewer Rat and Incursion Rat, on -1 to -3 Below.
 - Weapon: Plaguefang.
 - Sigil: Flamespite.
-- New battle art for 12 named enemies, plus the spores, stingers, imps and scenery.
+- New battle art for 11 named enemies, plus the spores, stingers, imps and scenery.
 - Chained prisoners, sewer pipes and drains on the floors Below.
 
 ### Changed
