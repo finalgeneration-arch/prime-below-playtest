@@ -4,12 +4,19 @@ Newest first. [Downloads](https://github.com/finalgeneration-arch/prime-below-pl
 
 ## v0.1.5 - 2026-12-30
 
+### Map expansion
+- Main Courtyard and Central Hall are now one map, with no loading between them.
+- New bridge joins the two.
+- Long new walkways to the Throne Room and the Cathedral.
+- Throne Room and Cathedral exteriors can be seen from the hall.
+- Barracks moved to its own wing, across a small wooden bridge.
+- Bigger accounting office.
+- Longer west corridor to the Industry Ward.
+- Dark sea now surrounds the whole castle.
+
 ### Changed
 - Credits title is now Final Generation.
-- Darker water around the Main Courtyard and Central Hall.
-- Central Hall layout updated.
-- Main Courtyard and Central Hall are now one map, joined by a bridge.
-- Rats can attack anywhere on that map, less often.
+- Rats can attack anywhere in the Main Courtyard and Central Hall, less often.
 - Old Seer moved upstairs at the inn.
 
 ### Fixed
