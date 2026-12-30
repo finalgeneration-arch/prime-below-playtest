@@ -7,3 +7,5 @@ Windows playtest builds. No GitHub account needed.
 3. Unzip it and run `Game.exe` in the `PrimeBelow` folder.
 
 **Intended playthrough ends at the Vanity boss.** Further content is available but incomplete.
+
+What changed in each build: [CHANGELOG](CHANGELOG.md)
