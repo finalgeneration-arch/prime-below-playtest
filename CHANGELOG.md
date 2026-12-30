@@ -2,6 +2,20 @@
 
 Newest first. [Downloads](https://github.com/finalgeneration-arch/prime-below-playtest/releases)
 
+## v0.1.5 - 2026-12-30
+
+### Changed
+- Credits title is now Final Generation.
+- Darker water around the Main Courtyard and Central Hall.
+- Central Hall layout updated.
+- Main Courtyard and Central Hall are now one map, joined by a bridge.
+- Rats can attack anywhere on that map, less often.
+- Old Seer moved upstairs at the inn.
+
+### Fixed
+- Typos in three item messages and the Hellcaster description.
+- Lighting on wall tops in the Main Courtyard and Central Hall.
+
 ## v0.1.4 - 2026-12-30
 
 ### Added
