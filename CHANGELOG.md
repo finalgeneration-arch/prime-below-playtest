@@ -2,6 +2,33 @@
 
 Newest first. [Downloads](https://github.com/finalgeneration-arch/prime-below-playtest/releases)
 
+## v0.1.8 - 2026-12-31
+
+### Added
+
+- Warp gates in Above Cathedral are built from the cathedral's own brick, and stone pillars match the walls.
+- A garden room in Above Cathedral, with a Rafflesia miniboss. It casts Mass Poison and attacks with Thornwhip. The light turns dark green inside.
+- A ruined Vigil altar in Above Cathedral. Augustine learns the story skill Blight there.
+- A Gate Wraith miniboss guards the latched gate in the Cathedral. It casts Lockout and Restrain.
+
+### Balance
+
+- Attack and Magic Attack above 7 add less damage per point, in tiers. Healing is unchanged.
+- Tougher enemies have about half the Defence and Magic Defence, and more HP to match. Enemies that had 0 Defence now have 1.
+- The Gate Wraith casts Holy 2 instead of Holy 3, about a third less damage.
+
+### World
+
+- Torches flicker slowly, each in its own time.
+- Light has softer shadow edges, and pillars cast shadows.
+- Pipes and drains in -1 Below have moving water.
+- The Gate Wraith is drawn larger in battle.
+
+### Fixed
+
+- Attacking with a tome showed a punch instead of the book.
+- Some torches in the Main Courtyard sat in a dark square.
+
 ## v0.1.7 - 2026-12-31
 
 ### Added
