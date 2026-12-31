@@ -2,6 +2,59 @@
 
 Newest first. [Downloads](https://github.com/finalgeneration-arch/prime-below-playtest/releases)
 
+## v0.1.7 - 2026-12-31
+
+### Added
+- Day, sunset and night outdoors. Time moves on with every death and every 6 battles.
+- The Gem Dragon can be found in the Mine, so the Dragon Hunter's quest can be finished.
+- The Frog Dragon quest also gives the Frog Ring, which stops Poison.
+- Unused skill points are shown on the main menu, and saving asks about them first.
+- The Guide and Augustine talk the first time a gate does not lead back.
+- A guard in the Main Courtyard reacts to the Warped Soldier's death.
+
+### Balance
+- Enemies with low Defence or Magic Defence take less damage: a third less at 1, a fifth less at 2, very little at 10.
+- Block stops more damage: physical hits do 30% (was 40%), elemental hits do 40% (was 50%).
+- Defence protects the party slightly less, most of all in heavy armour.
+- Incursion Pups and PackLeaders hit less hard. Pups are also slower.
+- The Gate Wraith has 70 HP (was 55).
+
+### World
+- Walls block the light of torches, portals and the party.
+- Portals glow with a slow green pulse.
+- Exits on the left and right side of a map are marked with light.
+- Industry Ward soldiers wear dirty iron armour, and guard the west checkpoint in the Main Courtyard.
+- The sea at the Industry Ward Ramparts matches the castle's, with waves against the cliffs and the sound of the ocean.
+- The Lower Dungeon Eastern Key is in a chest in the Industry Ward storage.
+- One of the Above Cathedral gates leads somewhere new.
+- Grey rubble replaces boulders in -1 Below and -2 Below.
+- Rocks and trees appear in battle less often.
+- The barkeep's storeroom quest has been removed.
+
+### Story
+- The Queen walks into and out of the first meeting in the Industry Ward.
+- New lines for Augustine and the Queen about the Bulwark.
+- New lines for the cover lesson in Lower Access and in the Cathedral storeroom.
+
+### Sound
+- Music drops much lower during dialogue.
+- Torches are much quieter in the Throne Room, Cathedral and Priest Barracks.
+- Gates in the Cathedral and Above Cathedral, and two locked doors in -1 Below, make a sound when opened.
+
+### Fixed
+- Signs, windows and vines let the player walk onto walls and roofs.
+- Locked doors showed their opening animation.
+- Pillars were drawn in front of the portals.
+- The Industry Ward Chapel and Secluded Temple were lit dark blue.
+- Light cut off in a hard line at the Industry Ward south stairs.
+- Dark patches in the Industry Ward Armory and on the Ramparts.
+- Thin bright lines between dark wall tiles.
+- Rocks and trees in battle appeared in the sky or on top of each other, and rats stood too low.
+- Rats used the wrong attack animation.
+- Characters could show each other's carved figure in battle.
+- Coins in the skill tree turned white.
+- Typos in dialogue and the Fire Charge description.
+
 ## v0.1.6 - 2026-12-31
 
 ### Added
