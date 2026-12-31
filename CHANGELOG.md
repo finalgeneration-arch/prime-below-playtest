@@ -2,6 +2,26 @@
 
 Newest first. [Downloads](https://github.com/finalgeneration-arch/prime-below-playtest/releases)
 
+## v0.1.6 - 2026-12-31
+
+### Added
+- A guard in Lower Access teaches cover, with a fight against the new Stealth Crab.
+- Waves break against the castle walls, with foam along the waterline.
+- Ocean sounds in the Main Courtyard and Flooded Court.
+- Fire crackle in the Throne Room, Cathedral and Priest Barracks.
+
+### Changed
+- New mix of the title music.
+- Whimsle now meets the party at the castle gate and explains incursion energy, in place of the guard.
+- The Flooded Court's water is now the same dark sea as the castle's.
+- The sea moves more smoothly.
+- The Incursion Cherub's Bash does a little less damage.
+- New icon for In Cover.
+
+### Fixed
+- The warp door in Lower Access was invisible.
+- Spelling in dialogue.
+
 ## v0.1.5 - 2026-12-30
 
 ### Map expansion
